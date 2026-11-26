@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QuickQ 排障笔记：连不上、掉线、变慢怎么查</title>
+<meta name="description" content="独立第三方整理的 QuickQ 排障笔记：连不上的六种情况、固定间隔掉线与随机掉线的区分、能连但打不开网页的代理问题，以及保持长期在线的设置。">
+<style>
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;max-width:760px;margin:0 auto;padding:2.5rem 1.25rem;line-height:1.8;color:#151515;background:#fbfbfa}
+h1{font-size:1.65rem;margin:0 0 .4rem}
+.lede{color:#555;margin:0 0 1.75rem}
+h2{font-size:1.02rem;margin:1.9rem 0 .45rem;padding-top:.9rem;border-top:1px solid #e6e4e1}
+ul{padding-left:1.1rem;margin:.4rem 0}
+li{margin:.4rem 0}
+a{color:#0b6b63}
+ol{padding-left:1.2rem}
+footer{margin-top:2.5rem;padding-top:1rem;border-top:1px solid #e6e4e1;color:#777;font-size:.85rem}
+</style>
+</head>
+<body>
+<h1>QuickQ 排障笔记</h1>
+<p class="lede">排障的第一步不是修，而是判断问题在哪一层。这一页把常见的六类现象按「判断顺序」排好，每类给出一个能在两分钟内做完的检查。</p>
+
+<h2>一、连不上</h2>
+<ul>
+<li><a href="https://quickqconn.com.cn/errors.html">QuickQ 连不上怎么办：六种情况</a> —— 从状态行有没有延迟数字开始分</li>
+<li><a href="https://quickqconn.com.cn/check.html">QuickQ 设置与连接自查：三步</a></li>
+<li><a href="https://quickqfaq.com.cn/faq-trouble.html">QuickQ 故障问答：十组</a></li>
+</ul>
+
+<h2>二、掉线</h2>
+<ul>
+<li><a href="https://quickqconn.com.cn/drop.html">QuickQ 老是掉线：四层顺序排查法</a> —— 本地网络、省电、协议端口、线路拥塞</li>
+<li><a href="https://quickqconn.com.cn/keep-online.html">QuickQ 怎么保持一直不掉线：五个设置</a></li>
+<li><a href="https://quickqconn.com.cn/case-drop.html">一次掉线复盘：从 20:10 到 21:40</a></li>
+</ul>
+
+<h2>三、能连但用不了</h2>
+<ul>
+<li><a href="https://quickqconn.com.cn/trouble-network.html">换网与特殊网络：四类连不上</a> —— 公司网、校园网、热点、单条线路</li>
+<li><a href="https://quickqconn.com.cn/latency.html">延迟怎么看：稳定与抖动的区别</a></li>
+</ul>
+
+<h2>四、慢</h2>
+<ul>
+<li><a href="https://quickqconn.com.cn/measure.html">自己测连接质量：三个数字</a></li>
+<li><a href="https://quickqconn.com.cn/trouble-client.html">客户端两类问题：自启与衰减</a></li>
+</ul>
+
+<h2>判断顺序（先做哪一步）</h2>
+<ol>
+<li>状态行有没有延迟数字 —— 没有数字说明握手就没成功</li>
+<li>延迟是否稳定 —— 稳定但偏高是距离，持续攀升是问题</li>
+<li>掉线是否固定间隔 —— 固定是定时器，随机是网络路径</li>
+</ol>
+
+<footer>
+<p>校对日期 2026-11-27。独立第三方整理，与产品官方无隶属关系；不提供安装包与账号。</p>
+</footer>
+</body>
+</html>
