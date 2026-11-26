@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>QuickQ 排障笔记：连不上、掉线、变慢怎么查</title>
-<meta name="description" content="独立第三方整理的 QuickQ 排障笔记：连不上的六种情况、固定间隔掉线与随机掉线的区分、能连但打不开网页的代理问题，以及保持长期在线的设置。">
+<meta name="description" content="独立第三方整理的 QuickQ 排障笔记：连不上的六种情况、固定间隔掉线与随机掉线的区分、能连但打不开网页的代理问题、下载中断与续传判断，以及保持长期在线的设置。">
 <style>
 body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;max-width:760px;margin:0 auto;padding:2.5rem 1.25rem;line-height:1.8;color:#151515;background:#fbfbfa}
 h1{font-size:1.65rem;margin:0 0 .4rem}
@@ -19,8 +19,9 @@ footer nav{margin:.4rem 0 .8rem}
 </style>
 </head>
 <body>
+
 <h1>QuickQ 排障笔记</h1>
-<p class="lede">排障的第一步不是修，而是判断问题在哪一层。这一页把常见的六类现象按「判断顺序」排好，每类给出一个能在两分钟内做完的检查。</p>
+<p class="lede">排障的第一步不是修，而是判断问题在哪一层。这一页把常见的现象按「判断顺序」排好，每类给出一个能在两分钟内做完的检查。</p>
 
 <h2>一、连不上</h2>
 <ul>
@@ -48,11 +49,20 @@ footer nav{margin:.4rem 0 .8rem}
 <li><a href="https://quickqconn.com.cn/trouble-client.html">客户端两类问题：自启与衰减</a></li>
 </ul>
 
+<h2>五、下载与文件</h2>
+<ul>
+<li><a href="https://win-quickq-download.com.cn/download-fail.html">QuickQ 下载失败：四种中断与判断</a> —— 截断、限速、连接重置、磁盘写满</li>
+<li><a href="https://win-quickq-download.com.cn/resume.html">QuickQ 下载中断：能否续传的判断</a></li>
+<li><a href="https://win-quickq-download.com.cn/download-speed.html">QuickQ 下载慢：限速与并发判断</a></li>
+<li><a href="https://win-quickq-download.com.cn/install-errors.html">QuickQ 下载后装不上：五类原因</a></li>
+</ul>
+
 <h2>判断顺序（先做哪一步）</h2>
 <ol>
 <li>状态行有没有延迟数字 —— 没有数字说明握手就没成功</li>
 <li>延迟是否稳定 —— 稳定但偏高是距离，持续攀升是问题</li>
 <li>掉线是否固定间隔 —— 固定是定时器，随机是网络路径</li>
+<li>下载中断后体积对不对 —— 偏小是截断，正常但哈希不符是被改写</li>
 </ol>
 
 <footer>
